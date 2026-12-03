@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Bac2 English",
+    "slug": "bac2-english",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}

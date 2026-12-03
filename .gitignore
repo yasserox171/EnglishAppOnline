@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Local-only files
+tunnel.log
+tunnel_url.txt
+test.db.*
+*.before-*
+bac2-app-v58/.git.old/
+.claude/settings.local.json
+.env
+.env.*
+
+# Not part of the app
+produit_scalaire_sinus.pdf

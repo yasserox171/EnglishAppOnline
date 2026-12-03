@@ -1,0 +1,1466 @@
+{
+  "unit": "Unit 1",
+  "title": "Youth: Potential and Challenges",
+  "note": "ثلاثة دروس حول Gerund و Infinitive مع نصوص عن الشباب، واختبار شامل للوحدة",
+  "lessons": [
+    {
+      "id": "u1-l1",
+      "title": "Lesson 1: The gerund (verb + -ing)",
+      "sections": [
+        {
+          "type": "video",
+          "title": "شرح القواعد",
+          "url": "/videos/u1-l1-gerund.mp4",
+          "summary": "الـ Gerund هو الفعل المنتهي بـ ing، ويُستعمل في الجملة كأنه اسم\n\nأولاً: بعد بعض الأفعال\nenjoy, avoid, mind, finish, keep, miss, suggest, consider, imagine, practise, give up, can't stand, can't help\nMy brother enjoys cooking for the family.\nHe gave up playing video games at night.\n\nثانياً: بعد حروف الجر\nin, at, of, about, for, without, before, after, instead of\nShe is interested in learning Spanish.\nThink carefully before answering.\n\nثالثاً: بعد بعض التعابير\nlook forward to, be used to, it's worth, there's no point in\nI'm looking forward to visiting Marrakech.\nانتبه: to في look forward to حرف جر، لذلك نقول visiting وليس visit\n\nرابعاً: في بداية الجملة كفاعل\nSwimming is good for your health."
+        },
+        {
+          "type": "quiz",
+          "title": "كويز القواعد",
+          "questions": [
+            {
+              "q": "She enjoys ___ novels in her free time.",
+              "options": [
+                "reading",
+                "read",
+                "to read",
+                "reads"
+              ],
+              "answer": 0,
+              "explanation": "بعد الفعل enjoy يأتي الفعل دائماً بصيغة V-ing"
+            },
+            {
+              "q": "Would you mind ___ the window, please?",
+              "options": [
+                "to open",
+                "opened",
+                "open",
+                "opening"
+              ],
+              "answer": 3,
+              "explanation": "بعد التعبير Would you mind نستعمل الفعل بصيغة V-ing"
+            },
+            {
+              "q": "My uncle finally gave up ___ fast food.",
+              "options": [
+                "eating",
+                "to eat",
+                "ate",
+                "eat"
+              ],
+              "answer": 0,
+              "explanation": "بعد give up بمعنى أقلع عن نستعمل الفعل بصيغة V-ing"
+            },
+            {
+              "q": "My sister is very good at ___ portraits.",
+              "options": [
+                "draw",
+                "drawing",
+                "to draw",
+                "drew"
+              ],
+              "answer": 1,
+              "explanation": "بعد حرف الجر at يأتي الفعل بصيغة V-ing"
+            },
+            {
+              "q": "___ in a team teaches you to respect others.",
+              "options": [
+                "Plays",
+                "Played",
+                "Playing",
+                "Play"
+              ],
+              "answer": 2,
+              "explanation": "عندما يكون الفعل فاعلاً في بداية الجملة نستعمل صيغة V-ing"
+            },
+            {
+              "q": "He left the house without ___ breakfast.",
+              "options": [
+                "to have",
+                "having",
+                "have",
+                "had"
+              ],
+              "answer": 1,
+              "explanation": "بعد without يأتي الفعل بصيغة V-ing"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "نص القراءة",
+          "body": "A Football Legend in the Making\n\nAnas grew up in a small village in the Atlas Mountains. As a child, he spent hours kicking a plastic ball against the wall of his house. His father wanted him to become a teacher, but Anas could not imagine doing anything other than playing football.\n\nAt the age of fourteen, he was spotted by a coach from a youth academy in Fes. Leaving his family was not easy. He missed seeing his mother every morning, and he often felt lonely. However, he kept training hard, even on cold winter days. Instead of complaining, he focused on improving his skills and on studying for his school exams at the same time.\n\nHis hard work paid off. At nineteen, Anas signed his first professional contract, and two years later he was playing for the national team. Today, millions of young people admire him, but he has never forgotten where he came from. He enjoys visiting schools in poor areas and talking to pupils about the importance of education.\n\n“Talent is not enough,” he often says. “Believing in yourself and working hard every day make the difference.” For many young Moroccans, Anas is proof that dreams can come true."
+        },
+        {
+          "type": "quiz",
+          "title": "أسئلة على النص",
+          "questions": [
+            {
+              "q": "Where did Anas grow up?",
+              "options": [
+                "In a small village in the Atlas Mountains",
+                "In a town near the sea",
+                "In a big city in the north",
+                "In a European capital"
+              ],
+              "answer": 0,
+              "explanation": "ذُكر ذلك في الجملة الأولى من النص"
+            },
+            {
+              "q": "What did his father want him to become?",
+              "options": [
+                "A teacher",
+                "A professional player",
+                "A football coach",
+                "A doctor"
+              ],
+              "answer": 0,
+              "explanation": "في الفقرة الأولى أراد والده أن يصبح أستاذاً"
+            },
+            {
+              "q": "What was difficult for Anas when he joined the academy?",
+              "options": [
+                "Paying for his training",
+                "Finding a good coach",
+                "Learning a new language",
+                "Living far from his family"
+              ],
+              "answer": 3,
+              "explanation": "في الفقرة الثانية لم يكن الابتعاد عن عائلته سهلاً وكان يشعر بالوحدة"
+            },
+            {
+              "q": "“His hard work paid off” means:",
+              "options": [
+                "He paid money to train",
+                "He lost his place in the team",
+                "His efforts brought him success",
+                "He stopped working hard"
+              ],
+              "answer": 2,
+              "explanation": "pay off تعني أن المجهود أعطى نتيجة إيجابية"
+            },
+            {
+              "q": "Which statement about Anas is TRUE?",
+              "options": [
+                "Anas stopped studying when he joined the academy",
+                "Anas visits schools in poor areas",
+                "Anas played for the national team at the age of fourteen",
+                "Anas has forgotten where he came from"
+              ],
+              "answer": 1,
+              "explanation": "في الفقرة الثالثة يزور أنس المدارس في المناطق الفقيرة"
+            },
+            {
+              "q": "The text is mainly about:",
+              "options": [
+                "the problems of village schools",
+                "how a young man achieved his dream through hard work",
+                "the history of football in Morocco",
+                "how to become a good teacher"
+              ],
+              "answer": 1,
+              "explanation": "النص يحكي قصة شاب حقق حلمه بفضل العمل الجاد"
+            }
+          ]
+        },
+        {
+          "type": "vocabulary",
+          "title": "المصطلحات",
+          "items": [
+            {
+              "word": "talent",
+              "meaning": "موهبة",
+              "example": "She has a real talent for music."
+            },
+            {
+              "word": "skill",
+              "meaning": "مهارة",
+              "example": "Teamwork is an important skill."
+            },
+            {
+              "word": "ambition",
+              "meaning": "طموح",
+              "example": "His ambition is to play in the World Cup."
+            },
+            {
+              "word": "potential",
+              "meaning": "إمكانات، قدرات كامنة",
+              "example": "Every young person has great potential."
+            },
+            {
+              "word": "achieve",
+              "meaning": "يحقّق",
+              "example": "You can achieve your goals if you work hard."
+            },
+            {
+              "word": "determination",
+              "meaning": "العزيمة، الإصرار",
+              "example": "She passed the exam thanks to her determination."
+            },
+            {
+              "word": "self-confidence",
+              "meaning": "الثقة بالنفس",
+              "example": "Sport helps teenagers build self-confidence."
+            },
+            {
+              "word": "role model",
+              "meaning": "قدوة",
+              "example": "My older brother is my role model."
+            },
+            {
+              "word": "pay off",
+              "meaning": "يؤتي ثماره",
+              "example": "Her hard work paid off when she won a scholarship."
+            },
+            {
+              "word": "spot (talent)",
+              "meaning": "يكتشف (موهبة)",
+              "example": "A coach spotted him at a local tournament."
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "كويز المصطلحات",
+          "questions": [
+            {
+              "q": "“Talent” means:",
+              "options": [
+                "موهبة",
+                "مدرسة",
+                "بطالة",
+                "مسابقة"
+              ],
+              "answer": 0,
+              "explanation": "talent تعني موهبة"
+            },
+            {
+              "q": "Her ___ to become a doctor pushed her to study day and night.",
+              "options": [
+                "ambition",
+                "laziness",
+                "boredom",
+                "unemployment"
+              ],
+              "answer": 0,
+              "explanation": "ambition تعني الطموح، وهو ما يدفعها إلى الدراسة"
+            },
+            {
+              "q": "A person you admire and want to be like is your ___ .",
+              "options": [
+                "rival",
+                "neighbour",
+                "classmate",
+                "role model"
+              ],
+              "answer": 3,
+              "explanation": "role model تعني القدوة"
+            },
+            {
+              "q": "All those hours of training finally ___ : he signed his first contract.",
+              "options": [
+                "ran out",
+                "gave up",
+                "paid off",
+                "fell down"
+              ],
+              "answer": 2,
+              "explanation": "pay off تعني أن المجهود أعطى نتيجة"
+            },
+            {
+              "q": "“Determination” is closest in meaning to:",
+              "options": [
+                "laziness",
+                "strong will",
+                "luck",
+                "fear"
+              ],
+              "answer": 1,
+              "explanation": "determination تعني العزيمة أو الإرادة القوية"
+            }
+          ]
+        },
+        {
+          "type": "pronunciation",
+          "title": "اختبار النطق",
+          "prompts": [
+            "talent",
+            "ambition",
+            "potential",
+            "achievement",
+            "confidence",
+            "determination",
+            "He enjoys playing football with his friends.",
+            "I'm looking forward to meeting you."
+          ],
+          "stress": {
+            "talent": "TAL-ent",
+            "ambition": "am-BI-tion",
+            "potential": "po-TEN-tial",
+            "achievement": "a-CHIEVE-ment",
+            "confidence": "CON-fi-dence",
+            "determination": "de-ter-mi-NA-tion"
+          }
+        },
+        {
+          "type": "end_test",
+          "title": "اختبار نهاية الدرس",
+          "questions": [
+            {
+              "q": "I'm looking forward to ___ you next summer.",
+              "options": [
+                "saw",
+                "seeing",
+                "see",
+                "to see"
+              ],
+              "answer": 1,
+              "explanation": "في look forward to تكون to حرف جر، لذلك يأتي بعدها الفعل بصيغة V-ing"
+            },
+            {
+              "q": "This museum is really worth ___ .",
+              "options": [
+                "visit",
+                "visiting",
+                "visited",
+                "to visit"
+              ],
+              "answer": 1,
+              "explanation": "بعد التعبير be worth نستعمل V-ing"
+            },
+            {
+              "q": "Instead of ___ TV all evening, why don't you read a book?",
+              "options": [
+                "watching",
+                "watch",
+                "watched",
+                "to watch"
+              ],
+              "answer": 0,
+              "explanation": "بعد instead of يأتي الفعل بصيغة V-ing"
+            },
+            {
+              "q": "When he tells jokes, I can't help ___ .",
+              "options": [
+                "laugh",
+                "to laugh",
+                "laughing",
+                "laughed"
+              ],
+              "answer": 2,
+              "explanation": "can't help بمعنى لا أستطيع منع نفسي، ويأتي بعدها V-ing"
+            },
+            {
+              "q": "Even after failing twice, she kept ___ .",
+              "options": [
+                "try",
+                "tried",
+                "to try",
+                "trying"
+              ],
+              "answer": 3,
+              "explanation": "بعد keep بمعنى استمر نستعمل V-ing"
+            },
+            {
+              "q": "You should avoid ___ your phone late at night.",
+              "options": [
+                "to use",
+                "used",
+                "use",
+                "using"
+              ],
+              "answer": 3,
+              "explanation": "بعد avoid نستعمل V-ing"
+            },
+            {
+              "q": "Her ___ helped her to overcome every difficulty.",
+              "options": [
+                "laziness",
+                "loneliness",
+                "determination",
+                "illiteracy"
+              ],
+              "answer": 2,
+              "explanation": "determination تعني العزيمة"
+            },
+            {
+              "q": "Someone who works with a lot of effort is ___ .",
+              "options": [
+                "hard-working",
+                "lazy",
+                "careless",
+                "selfish"
+              ],
+              "answer": 0,
+              "explanation": "hard-working تعني مجتهد"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u1-l2",
+      "title": "Lesson 2: The infinitive (to + verb)",
+      "sections": [
+        {
+          "type": "video",
+          "title": "شرح القواعد",
+          "url": "/videos/u1-l2-infinitive.mp4",
+          "summary": "الـ Infinitive هو to متبوعة بالفعل في صيغته الأصلية، مثل to study\n\nأولاً: بعد بعض الأفعال\nwant, decide, hope, plan, promise, refuse, agree, manage, afford, learn, offer, would like\nShe hopes to become a doctor.\n\nثانياً: فعل ثم مفعول به ثم to\nwant, ask, tell, advise, encourage, allow, invite, remind, persuade\nThe teacher asked us to work in groups.\n\nثالثاً: بعد الصفات\nIt is difficult to learn a language in a month.\nI'm happy to help you.\n\nرابعاً: للتعبير عن الهدف بمعنى لكي\nShe studies hard to pass the exam.\n\nخامساً: بعد too و enough\nThe water is too cold to swim in.\nShe is old enough to vote.\n\nسادساً: بعد كلمات الاستفهام مثل what و how و where\nI don't know what to say.\n\nانتبه: بعد make و let وبعد can و must و should نستعمل الفعل بدون to\nThe film made me cry.\nLet me help you."
+        },
+        {
+          "type": "quiz",
+          "title": "كويز القواعد",
+          "questions": [
+            {
+              "q": "They decided ___ a small business together.",
+              "options": [
+                "started",
+                "start",
+                "to start",
+                "starting"
+              ],
+              "answer": 2,
+              "explanation": "بعد decide نستعمل to مع الفعل"
+            },
+            {
+              "q": "I can't afford ___ a new laptop this year.",
+              "options": [
+                "buying",
+                "buy",
+                "bought",
+                "to buy"
+              ],
+              "answer": 3,
+              "explanation": "بعد afford نستعمل to مع الفعل"
+            },
+            {
+              "q": "My teacher advised me ___ more English books.",
+              "options": [
+                "to read",
+                "read",
+                "reads",
+                "reading"
+              ],
+              "answer": 0,
+              "explanation": "بعد advise والمفعول به me نستعمل to مع الفعل"
+            },
+            {
+              "q": "She went to the library ___ for her exam.",
+              "options": [
+                "revised",
+                "to revise",
+                "revise",
+                "revising"
+              ],
+              "answer": 1,
+              "explanation": "نستعمل to مع الفعل للتعبير عن الهدف بمعنى لكي"
+            },
+            {
+              "q": "It is important ___ enough sleep before an exam.",
+              "options": [
+                "get",
+                "to get",
+                "got",
+                "getting"
+              ],
+              "answer": 1,
+              "explanation": "في التركيب It is مع صفة مثل important نستعمل to مع الفعل"
+            },
+            {
+              "q": "My parents let me ___ out until ten o'clock.",
+              "options": [
+                "go",
+                "went",
+                "to go",
+                "going"
+              ],
+              "answer": 0,
+              "explanation": "بعد let نستعمل الفعل بدون to"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "نص القراءة",
+          "body": "Youth: A Time of Challenges\n\nBeing young is exciting, but it is not always easy. Many young Moroccans want to find a good job after their studies, but unemployment remains one of the biggest problems they face. Some graduates wait for years before they manage to find stable work. Others decide to emigrate, hoping to build a better future abroad.\n\nSchool dropout is another serious challenge. Some pupils leave school early to help their families financially. Without qualifications, they often struggle to find decent jobs, and a few of them fall into delinquency or drug abuse.\n\nPeer pressure also affects teenagers. Many of them find it hard to say “no” to their friends, even when they know that something is wrong. Social media can make things worse by pushing young people to compare themselves with others.\n\nHowever, young people are not only a problem to solve; they are a resource to invest in. Associations and youth centres encourage teenagers to develop their skills through sport, art and volunteering. Experts advise governments to listen to young people and to involve them in decision-making. When a society chooses to trust its youth, young people are ready to change their communities for the better."
+        },
+        {
+          "type": "quiz",
+          "title": "أسئلة على النص",
+          "questions": [
+            {
+              "q": "According to the text, one of the biggest problems young Moroccans face is:",
+              "options": [
+                "the price of phones",
+                "bad weather",
+                "the lack of schools",
+                "unemployment"
+              ],
+              "answer": 3,
+              "explanation": "في الفقرة الأولى البطالة من أكبر المشاكل التي يواجهها الشباب"
+            },
+            {
+              "q": "Why do some pupils leave school early?",
+              "options": [
+                "To help their families financially",
+                "To travel abroad",
+                "To play professional sport",
+                "To join an association"
+              ],
+              "answer": 0,
+              "explanation": "في الفقرة الثانية يغادرون المدرسة لمساعدة عائلاتهم مادياً"
+            },
+            {
+              "q": "In the text, “peer pressure” refers to:",
+              "options": [
+                "rules made by parents",
+                "the influence of friends of the same age",
+                "stress caused by exams",
+                "pressure from teachers"
+              ],
+              "answer": 1,
+              "explanation": "peer pressure تعني ضغط الأصدقاء والأقران"
+            },
+            {
+              "q": "How can social media make things worse?",
+              "options": [
+                "By encouraging them to volunteer",
+                "By pushing young people to compare themselves with others",
+                "By helping them find jobs",
+                "By teaching them new skills"
+              ],
+              "answer": 1,
+              "explanation": "في الفقرة الثالثة تدفع الشباب إلى مقارنة أنفسهم بالآخرين"
+            },
+            {
+              "q": "Which statement is TRUE according to the text?",
+              "options": [
+                "Some graduates wait for years to find stable work",
+                "All young Moroccans want to emigrate",
+                "Dropping out of school guarantees a good job",
+                "Youth centres stop teenagers from doing sport"
+              ],
+              "answer": 0,
+              "explanation": "في الفقرة الأولى ينتظر بعض الخريجين سنوات قبل أن يجدوا عملاً مستقراً"
+            },
+            {
+              "q": "What does the writer think about young people?",
+              "options": [
+                "They are not interested in their communities",
+                "They are only a problem",
+                "They are a resource to invest in",
+                "They are too young to take part in decisions"
+              ],
+              "answer": 2,
+              "explanation": "في الفقرة الأخيرة الشباب ثروة يجب الاستثمار فيها"
+            }
+          ]
+        },
+        {
+          "type": "vocabulary",
+          "title": "المصطلحات",
+          "items": [
+            {
+              "word": "unemployment",
+              "meaning": "البطالة",
+              "example": "Unemployment is high among young graduates."
+            },
+            {
+              "word": "graduate",
+              "meaning": "خرّيج",
+              "example": "My cousin is a science graduate looking for a job."
+            },
+            {
+              "word": "school dropout",
+              "meaning": "الانقطاع عن الدراسة، الهدر المدرسي",
+              "example": "School dropout is a serious problem in rural areas."
+            },
+            {
+              "word": "peer pressure",
+              "meaning": "ضغط الأقران",
+              "example": "Some teenagers start smoking because of peer pressure."
+            },
+            {
+              "word": "delinquency",
+              "meaning": "الانحراف، جنوح الأحداث",
+              "example": "Poverty can sometimes lead to delinquency."
+            },
+            {
+              "word": "drug abuse",
+              "meaning": "تعاطي المخدرات",
+              "example": "Associations organise campaigns against drug abuse."
+            },
+            {
+              "word": "emigrate",
+              "meaning": "يهاجر إلى بلد آخر",
+              "example": "Many young people dream of emigrating to Canada."
+            },
+            {
+              "word": "qualifications",
+              "meaning": "مؤهلات، شهادات",
+              "example": "Without qualifications, it is hard to find a good job."
+            },
+            {
+              "word": "struggle",
+              "meaning": "يكافح، يجد صعوبة",
+              "example": "He struggled to pay for his studies."
+            },
+            {
+              "word": "volunteering",
+              "meaning": "العمل التطوعي",
+              "example": "Volunteering helps young people develop new skills."
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "كويز المصطلحات",
+          "questions": [
+            {
+              "q": "“Unemployment” means:",
+              "options": [
+                "الهجرة",
+                "التعليم",
+                "الصحة",
+                "البطالة"
+              ],
+              "answer": 3,
+              "explanation": "unemployment تعني البطالة"
+            },
+            {
+              "q": "Leaving school before finishing your studies is called ___ .",
+              "options": [
+                "school dropout",
+                "graduation",
+                "qualification",
+                "volunteering"
+              ],
+              "answer": 0,
+              "explanation": "school dropout تعني الانقطاع عن الدراسة"
+            },
+            {
+              "q": "When your friends push you to do something you don't really want to do, this is ___ .",
+              "options": [
+                "self-confidence",
+                "peer pressure",
+                "volunteering",
+                "a qualification"
+              ],
+              "answer": 1,
+              "explanation": "peer pressure تعني ضغط الأصدقاء"
+            },
+            {
+              "q": "A person who has finished university is a ___ .",
+              "options": [
+                "graduate",
+                "beginner",
+                "dropout",
+                "pupil"
+              ],
+              "answer": 0,
+              "explanation": "graduate تعني خرّيج"
+            },
+            {
+              "q": "To leave your own country in order to live in another one is to ___ .",
+              "options": [
+                "volunteer",
+                "graduate",
+                "emigrate",
+                "struggle"
+              ],
+              "answer": 2,
+              "explanation": "emigrate تعني يهاجر"
+            }
+          ]
+        },
+        {
+          "type": "pronunciation",
+          "title": "اختبار النطق",
+          "prompts": [
+            "unemployment",
+            "qualification",
+            "emigrate",
+            "society",
+            "volunteer",
+            "pressure",
+            "They decided to start a youth association.",
+            "My parents encouraged me to study abroad."
+          ],
+          "stress": {
+            "unemployment": "un-em-PLOY-ment",
+            "qualification": "qual-i-fi-CA-tion",
+            "emigrate": "EM-i-grate",
+            "society": "so-CI-e-ty",
+            "volunteer": "vol-un-TEER",
+            "pressure": "PRES-sure"
+          }
+        },
+        {
+          "type": "end_test",
+          "title": "اختبار نهاية الدرس",
+          "questions": [
+            {
+              "q": "We hope ___ the final match on Sunday.",
+              "options": [
+                "win",
+                "winning",
+                "to win",
+                "won"
+              ],
+              "answer": 2,
+              "explanation": "بعد hope نستعمل to مع الفعل"
+            },
+            {
+              "q": "The coach encouraged the players ___ harder.",
+              "options": [
+                "to work",
+                "working",
+                "worked",
+                "work"
+              ],
+              "answer": 0,
+              "explanation": "بعد encourage والمفعول به نستعمل to مع الفعل"
+            },
+            {
+              "q": "He is too young ___ a car.",
+              "options": [
+                "drive",
+                "drove",
+                "to drive",
+                "driving"
+              ],
+              "answer": 2,
+              "explanation": "بعد too مع صفة نستعمل to مع الفعل"
+            },
+            {
+              "q": "Can you tell me how ___ to the youth centre?",
+              "options": [
+                "get",
+                "got",
+                "getting",
+                "to get"
+              ],
+              "answer": 3,
+              "explanation": "بعد كلمات الاستفهام مثل how نستعمل to مع الفعل"
+            },
+            {
+              "q": "He promised ___ late again.",
+              "options": [
+                "not being",
+                "not be",
+                "don't be",
+                "not to be"
+              ],
+              "answer": 3,
+              "explanation": "النفي يكون بوضع not قبل to"
+            },
+            {
+              "q": "Our teacher made us ___ the essay again.",
+              "options": [
+                "to write",
+                "write",
+                "wrote",
+                "writing"
+              ],
+              "answer": 1,
+              "explanation": "بعد make والمفعول به نستعمل الفعل بدون to"
+            },
+            {
+              "q": "Many ___ cannot find a job even with a university degree.",
+              "options": [
+                "graduates",
+                "children",
+                "dropouts",
+                "pupils"
+              ],
+              "answer": 0,
+              "explanation": "graduates هم خرّيجو الجامعة"
+            },
+            {
+              "q": "Omar didn't want to skip class, but he did it because all his friends were doing it. This is an example of ___ .",
+              "options": [
+                "volunteering",
+                "peer pressure",
+                "self-confidence",
+                "unemployment"
+              ],
+              "answer": 1,
+              "explanation": "تأثير الأصدقاء على قراراتنا يسمى peer pressure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u1-l3",
+      "title": "Lesson 3: Gerund or infinitive?",
+      "sections": [
+        {
+          "type": "video",
+          "title": "شرح القواعد",
+          "url": "/videos/u1-l3-gerund-or-infinitive.mp4",
+          "summary": "بعض الأفعال يمكن أن يأتي بعدها V-ing أو to مع الفعل\n\nأولاً: بدون تغيير كبير في المعنى\nlike, love, hate, prefer, start, begin, continue\nShe began learning English at six.\nShe began to learn English at six.\n\nثانياً: مع تغيير في المعنى\n\nstop + V-ing: التوقف نهائياً عن فعل شيء\nHe stopped playing video games.\nstop + to: التوقف من أجل فعل شيء آخر\nWe stopped to take a photo.\n\nremember / forget + V-ing: تذكّر أو نسيان شيء حدث في الماضي\nI remember visiting this town as a child.\nremember / forget + to: تذكّر أو نسيان شيء يجب القيام به\nRemember to lock the door.\n\ntry + V-ing: تجربة طريقة لمعرفة النتيجة\nTry drinking warm milk if you can't sleep.\ntry + to: محاولة القيام بشيء صعب\nI tried to lift the box, but it was too heavy.\n\nregret + V-ing: الندم على شيء فعلته في الماضي\nI regret leaving school early.\nregret + to: إعلان خبر سيئ بأسلوب رسمي\nWe regret to announce that the shop will close."
+        },
+        {
+          "type": "quiz",
+          "title": "كويز القواعد",
+          "questions": [
+            {
+              "q": "He stopped ___ when the doctor warned him about his lungs.",
+              "options": [
+                "smoking",
+                "smoke",
+                "smoked",
+                "to smoke"
+              ],
+              "answer": 0,
+              "explanation": "stop مع V-ing تعني التوقف نهائياً عن فعل الشيء"
+            },
+            {
+              "q": "On the way home, we stopped ___ some bread.",
+              "options": [
+                "buying",
+                "to buy",
+                "buy",
+                "bought"
+              ],
+              "answer": 1,
+              "explanation": "stop مع to تعني التوقف من أجل القيام بشيء آخر"
+            },
+            {
+              "q": "Don't forget ___ the lights before you leave.",
+              "options": [
+                "switch off",
+                "switching off",
+                "to switch off",
+                "switched off"
+              ],
+              "answer": 2,
+              "explanation": "forget مع to تعني نسيان شيء يجب القيام به"
+            },
+            {
+              "q": "I remember ___ him at a concert two years ago.",
+              "options": [
+                "meeting",
+                "to meet",
+                "meet",
+                "met"
+              ],
+              "answer": 0,
+              "explanation": "remember مع V-ing تعني تذكّر شيء حدث في الماضي"
+            },
+            {
+              "q": "“Try adding some salt to the soup.” This means:",
+              "options": [
+                "Make a big effort to add salt",
+                "Never add salt to the soup",
+                "You added salt to the soup yesterday",
+                "Add some salt and see if the soup tastes better"
+              ],
+              "answer": 3,
+              "explanation": "try مع V-ing تعني تجربة شيء لمعرفة النتيجة"
+            },
+            {
+              "q": "We regret ___ you that the concert has been cancelled.",
+              "options": [
+                "inform",
+                "to inform",
+                "informed",
+                "informing"
+              ],
+              "answer": 1,
+              "explanation": "regret مع to تُستعمل لإعلان خبر سيئ بأسلوب رسمي"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "نص القراءة",
+          "body": "A Second Chance\n\nWhen Salma was sixteen, she stopped going to school. Her family needed money, so she started working in a small clothes shop. For two years, she tried to forget her dream of becoming a nurse.\n\nOne day, a customer told her about a youth association in her neighbourhood that offered free evening classes. Salma decided to try attending a few lessons. She still remembers walking into the classroom for the first time: she was nervous, but the volunteers welcomed her warmly.\n\nThe association changed her life. She learned to manage her time, improved her French and English, and passed the baccalaureate as an independent candidate. Today, she is studying nursing, and every Saturday she volunteers at the same association to help other young people.\n\n“I don't regret leaving the shop,” she says. “But I regret not asking for help earlier. Many teenagers think it is too late to go back to school. I always tell them: stop to think about your future, and don't forget to ask for support. Young people have amazing potential, but sometimes they need someone to believe in them.”\n\nStories like Salma's show that, with the right support, young people can turn their challenges into opportunities."
+        },
+        {
+          "type": "quiz",
+          "title": "أسئلة على النص",
+          "questions": [
+            {
+              "q": "Why did Salma stop going to school?",
+              "options": [
+                "She wanted to become a volunteer",
+                "She moved to another city",
+                "She failed her exams",
+                "Her family needed money"
+              ],
+              "answer": 3,
+              "explanation": "في الفقرة الأولى كانت عائلتها بحاجة إلى المال"
+            },
+            {
+              "q": "How did Salma hear about the association?",
+              "options": [
+                "She saw an advert on TV",
+                "A customer told her about it",
+                "Her teacher sent her there",
+                "Her mother found it online"
+              ],
+              "answer": 1,
+              "explanation": "في الفقرة الثانية أخبرتها إحدى الزبونات عن الجمعية"
+            },
+            {
+              "q": "“She still remembers walking into the classroom” means:",
+              "options": [
+                "She has a memory of that moment",
+                "She must not forget to walk into the classroom",
+                "She has forgotten that moment",
+                "She walks into the classroom every day"
+              ],
+              "answer": 0,
+              "explanation": "remember مع V-ing تعني تذكّر حدث من الماضي"
+            },
+            {
+              "q": "What does Salma do every Saturday?",
+              "options": [
+                "She takes evening classes",
+                "She volunteers at the association",
+                "She sits for exams",
+                "She works in the clothes shop"
+              ],
+              "answer": 1,
+              "explanation": "في الفقرة الثالثة تتطوع كل سبت في الجمعية نفسها"
+            },
+            {
+              "q": "What does Salma regret?",
+              "options": [
+                "Joining the association",
+                "Studying nursing",
+                "Not asking for help earlier",
+                "Leaving the shop"
+              ],
+              "answer": 2,
+              "explanation": "في الفقرة الرابعة تندم لأنها لم تطلب المساعدة مبكراً"
+            },
+            {
+              "q": "What is the main message of the text?",
+              "options": [
+                "With the right support, young people can turn challenges into opportunities",
+                "Leaving school is always a good decision",
+                "Only rich teenagers can succeed",
+                "Associations should replace schools"
+              ],
+              "answer": 0,
+              "explanation": "الجملة الأخيرة تلخص الفكرة الرئيسية للنص"
+            }
+          ]
+        },
+        {
+          "type": "vocabulary",
+          "title": "المصطلحات",
+          "items": [
+            {
+              "word": "association",
+              "meaning": "جمعية",
+              "example": "She joined an association that helps street children."
+            },
+            {
+              "word": "volunteer",
+              "meaning": "متطوّع، يتطوّع",
+              "example": "He volunteers at the hospital every weekend."
+            },
+            {
+              "word": "neighbourhood",
+              "meaning": "حيّ سكني",
+              "example": "There is a new youth centre in our neighbourhood."
+            },
+            {
+              "word": "independent candidate",
+              "meaning": "مترشّح حرّ",
+              "example": "He passed the baccalaureate as an independent candidate."
+            },
+            {
+              "word": "support",
+              "meaning": "الدعم، المساندة",
+              "example": "With her family's support, she went back to school."
+            },
+            {
+              "word": "opportunity",
+              "meaning": "فرصة",
+              "example": "The training course is a great opportunity for young people."
+            },
+            {
+              "word": "community",
+              "meaning": "المجتمع المحلي",
+              "example": "Young volunteers can change their community."
+            },
+            {
+              "word": "nervous",
+              "meaning": "متوتّر، قلِق",
+              "example": "I always feel nervous before exams."
+            },
+            {
+              "word": "warmly",
+              "meaning": "بحرارة، بلطف",
+              "example": "The teachers welcomed the new students warmly."
+            },
+            {
+              "word": "regret",
+              "meaning": "يندم، ندم",
+              "example": "I don't regret my decision."
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "title": "كويز المصطلحات",
+          "questions": [
+            {
+              "q": "A volunteer is someone who ___ .",
+              "options": [
+                "earns a lot of money",
+                "never helps others",
+                "works only at night",
+                "works without being paid"
+              ],
+              "answer": 3,
+              "explanation": "volunteer هو من يعمل دون مقابل"
+            },
+            {
+              "q": "“Association” means:",
+              "options": [
+                "جمعية",
+                "ملعب",
+                "شركة",
+                "مستشفى"
+              ],
+              "answer": 0,
+              "explanation": "association تعني جمعية"
+            },
+            {
+              "q": "A person who sits for the baccalaureate without being enrolled in a school is ___ .",
+              "options": [
+                "a headmaster",
+                "a teacher",
+                "an independent candidate",
+                "a graduate"
+              ],
+              "answer": 2,
+              "explanation": "independent candidate تعني مترشّح حرّ"
+            },
+            {
+              "q": "“Opportunity” is closest in meaning to:",
+              "options": [
+                "chance",
+                "danger",
+                "problem",
+                "fear"
+              ],
+              "answer": 0,
+              "explanation": "opportunity تعني فرصة"
+            },
+            {
+              "q": "Before her first lesson, Salma felt ___ because she didn't know anyone.",
+              "options": [
+                "rich",
+                "nervous",
+                "proud",
+                "lazy"
+              ],
+              "answer": 1,
+              "explanation": "nervous تعني متوترة أو قلقة"
+            }
+          ]
+        },
+        {
+          "type": "pronunciation",
+          "title": "اختبار النطق",
+          "prompts": [
+            "association",
+            "candidate",
+            "neighbourhood",
+            "opportunity",
+            "community",
+            "nervous",
+            "Don't forget to ask for support.",
+            "I remember meeting her at the youth centre."
+          ],
+          "stress": {
+            "association": "as-so-ci-A-tion",
+            "candidate": "CAN-di-date",
+            "neighbourhood": "NEIGH-bour-hood",
+            "opportunity": "op-por-TU-ni-ty",
+            "community": "com-MU-ni-ty",
+            "nervous": "NER-vous"
+          }
+        },
+        {
+          "type": "end_test",
+          "title": "اختبار نهاية الدرس",
+          "questions": [
+            {
+              "q": "Remember ___ your homework before Monday!",
+              "options": [
+                "finish",
+                "to finish",
+                "finished",
+                "finishing"
+              ],
+              "answer": 1,
+              "explanation": "remember مع to تعني تذكّر شيء يجب القيام به"
+            },
+            {
+              "q": "I'll never forget ___ the sea for the first time.",
+              "options": [
+                "seeing",
+                "saw",
+                "see",
+                "to see"
+              ],
+              "answer": 0,
+              "explanation": "never forget مع V-ing تعني عدم نسيان ذكرى من الماضي"
+            },
+            {
+              "q": "He was tired, so he stopped ___ a rest.",
+              "options": [
+                "taking",
+                "took",
+                "take",
+                "to take"
+              ],
+              "answer": 3,
+              "explanation": "stop مع to تعني التوقف من أجل القيام بشيء"
+            },
+            {
+              "q": "“I stopped eating sugar.” means:",
+              "options": [
+                "I forgot to eat sugar",
+                "I stopped in order to eat sugar",
+                "I ate sugar for the first time",
+                "I don't eat sugar anymore"
+              ],
+              "answer": 3,
+              "explanation": "stop مع V-ing تعني التوقف نهائياً"
+            },
+            {
+              "q": "Do you regret ___ your hometown?",
+              "options": [
+                "leaving",
+                "left",
+                "leave",
+                "to leave"
+              ],
+              "answer": 0,
+              "explanation": "regret مع V-ing تعني الندم على شيء حدث في الماضي"
+            },
+            {
+              "q": "“It started to rain.” has the same meaning as:",
+              "options": [
+                "It never rains.",
+                "It started raining.",
+                "It is going to rain.",
+                "It stopped raining."
+              ],
+              "answer": 1,
+              "explanation": "start تقبل الصيغتين دون تغيير في المعنى"
+            },
+            {
+              "q": "People who work for an association without pay are ___ .",
+              "options": [
+                "graduates",
+                "candidates",
+                "volunteers",
+                "customers"
+              ],
+              "answer": 2,
+              "explanation": "volunteers هم المتطوعون"
+            },
+            {
+              "q": "The ___ where I live has a new youth centre.",
+              "options": [
+                "regret",
+                "support",
+                "neighbourhood",
+                "opportunity"
+              ],
+              "answer": 2,
+              "explanation": "neighbourhood تعني الحيّ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u1-quiz",
+      "title": "Language Quiz 1: Unit review",
+      "sections": [
+        {
+          "type": "end_test",
+          "title": "اختبار الوحدة الأولى",
+          "questions": [
+            {
+              "q": "Most teenagers enjoy ___ time with their friends.",
+              "options": [
+                "to spend",
+                "spent",
+                "spending",
+                "spend"
+              ],
+              "answer": 2,
+              "explanation": "بعد enjoy نستعمل V-ing"
+            },
+            {
+              "q": "The association invited young people ___ part in a clean-up campaign.",
+              "options": [
+                "took",
+                "to take",
+                "take",
+                "taking"
+              ],
+              "answer": 1,
+              "explanation": "بعد invite والمفعول به نستعمل to مع الفعل"
+            },
+            {
+              "q": "I'll never forget ___ my first goal for the school team.",
+              "options": [
+                "scoring",
+                "to score",
+                "score",
+                "scored"
+              ],
+              "answer": 0,
+              "explanation": "never forget مع V-ing تعني تذكّر حدث من الماضي"
+            },
+            {
+              "q": "Remember ___ your ID card to the exam.",
+              "options": [
+                "brought",
+                "bring",
+                "bringing",
+                "to bring"
+              ],
+              "answer": 3,
+              "explanation": "remember مع to تعني تذكّر شيء يجب القيام به"
+            },
+            {
+              "q": "She is interested in ___ for an NGO.",
+              "options": [
+                "worked",
+                "to work",
+                "working",
+                "work"
+              ],
+              "answer": 2,
+              "explanation": "بعد حرف الجر in نستعمل V-ing"
+            },
+            {
+              "q": "They refused ___ the rules of the game.",
+              "options": [
+                "to accept",
+                "accept",
+                "accepting",
+                "accepted"
+              ],
+              "answer": 0,
+              "explanation": "بعد refuse نستعمل to مع الفعل"
+            },
+            {
+              "q": "Unemployment is the situation of ___ .",
+              "options": [
+                "being without a home",
+                "being without a family",
+                "being without a job",
+                "being without friends"
+              ],
+              "answer": 2,
+              "explanation": "unemployment تعني البطالة"
+            },
+            {
+              "q": "A ___ is a person we admire and want to imitate.",
+              "options": [
+                "rival",
+                "dropout",
+                "candidate",
+                "role model"
+              ],
+              "answer": 3,
+              "explanation": "role model تعني القدوة"
+            },
+            {
+              "q": "Which of these is NOT a challenge facing young people?",
+              "options": [
+                "talent",
+                "unemployment",
+                "delinquency",
+                "school dropout"
+              ],
+              "answer": 0,
+              "explanation": "talent موهبة وليست مشكلة"
+            },
+            {
+              "q": "She has great ___ : one day she can become a successful artist.",
+              "options": [
+                "unemployment",
+                "potential",
+                "regret",
+                "pressure"
+              ],
+              "answer": 1,
+              "explanation": "potential تعني القدرات الكامنة"
+            },
+            {
+              "q": "“Volunteering” means:",
+              "options": [
+                "البطالة",
+                "العمل التطوعي",
+                "العمل الليلي",
+                "الهجرة"
+              ],
+              "answer": 1,
+              "explanation": "volunteering تعني العمل التطوعي"
+            },
+            {
+              "q": "A: Social media wastes teenagers' time.\nB: ___ They spend hours scrolling every day.",
+              "options": [
+                "I couldn't agree more.",
+                "I'm afraid I disagree.",
+                "Nice to meet you.",
+                "What time is it?"
+              ],
+              "answer": 0,
+              "explanation": "B يوافق ثم يعطي سبباً، و I couldn't agree more تعني أوافق تماماً"
+            },
+            {
+              "q": "A: Young people should be allowed to vote at 16.\nB: ___ I think they are too young for such decisions.",
+              "options": [
+                "Thank you very much.",
+                "Absolutely, you're right.",
+                "That's exactly what I think.",
+                "I'm afraid I don't agree."
+              ],
+              "answer": 3,
+              "explanation": "B يعترض بلباقة ثم يشرح رأيه"
+            },
+            {
+              "q": "Which expression shows PARTIAL agreement?",
+              "options": [
+                "You're completely right.",
+                "That's true, but ...",
+                "Absolutely!",
+                "I totally disagree."
+              ],
+              "answer": 1,
+              "explanation": "That's true, but تعني الموافقة على جزء من الرأي فقط"
+            },
+            {
+              "q": "Which expression is used to give your opinion?",
+              "options": [
+                "Nice to meet you.",
+                "Thank you for your help.",
+                "As far as I'm concerned, ...",
+                "See you tomorrow."
+              ],
+              "answer": 2,
+              "explanation": "As far as I'm concerned تعني بالنسبة لي أو في رأيي"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "functions_and_writing": {
+    "functions": {
+      "title": "Expressing opinions, agreeing and disagreeing",
+      "phrases": [
+        "In my opinion, ...",
+        "In my view, ...",
+        "I think / I believe that ...",
+        "As far as I'm concerned, ...",
+        "Personally, I feel that ...",
+        "It seems to me that ...",
+        "To be honest, ...",
+        "I agree with you.",
+        "I couldn't agree more.",
+        "Absolutely! / Exactly!",
+        "That's exactly what I think.",
+        "You're right.",
+        "I'm of the same opinion.",
+        "That's true, but ...",
+        "I agree up to a point, but ...",
+        "You may be right, but ...",
+        "I see your point, but ...",
+        "I'm afraid I disagree.",
+        "I'm sorry, but I can't agree.",
+        "I don't think so.",
+        "I'm not sure about that.",
+        "I totally disagree.",
+        "That's not true at all.",
+        "I don't agree at all."
+      ],
+      "groups": [
+        {
+          "label": "Giving your opinion",
+          "label_ar": "إبداء الرأي",
+          "phrases": [
+            "In my opinion, ...",
+            "In my view, ...",
+            "I think / I believe that ...",
+            "As far as I'm concerned, ...",
+            "Personally, I feel that ...",
+            "It seems to me that ...",
+            "To be honest, ..."
+          ]
+        },
+        {
+          "label": "Agreeing",
+          "label_ar": "الموافقة",
+          "phrases": [
+            "I agree with you.",
+            "I couldn't agree more.",
+            "Absolutely! / Exactly!",
+            "That's exactly what I think.",
+            "You're right.",
+            "I'm of the same opinion."
+          ]
+        },
+        {
+          "label": "Partly agreeing",
+          "label_ar": "الموافقة الجزئية",
+          "phrases": [
+            "That's true, but ...",
+            "I agree up to a point, but ...",
+            "You may be right, but ...",
+            "I see your point, but ..."
+          ]
+        },
+        {
+          "label": "Disagreeing politely",
+          "label_ar": "الاعتراض بلباقة",
+          "phrases": [
+            "I'm afraid I disagree.",
+            "I'm sorry, but I can't agree.",
+            "I don't think so.",
+            "I'm not sure about that."
+          ]
+        },
+        {
+          "label": "Disagreeing strongly",
+          "label_ar": "الاعتراض بقوة",
+          "phrases": [
+            "I totally disagree.",
+            "That's not true at all.",
+            "I don't agree at all."
+          ]
+        }
+      ],
+      "dialogue": [
+        "Sara: In my opinion, young people spend too much time on their phones.",
+        "Karim: I agree up to a point, but phones also help them learn new things.",
+        "Sara: That's true, but many teenagers only use them for games and social media.",
+        "Karim: I'm afraid I disagree. Many of my friends use apps to learn English.",
+        "Sara: Well, I see your point. Maybe the real problem is how we use them.",
+        "Karim: Exactly! That's what I think."
+      ],
+      "task": "Work with a partner. Discuss this statement: “Young people should do volunteer work before going to university.” Use at least four expressions from the list: give your opinion, agree, partly agree and disagree."
+    },
+    "writing": {
+      "title": "Describing a person",
+      "guide": "الهدف: كتابة فقرة من 120 إلى 150 كلمة تصف فيها شخصاً تعرفه أو تُعجب به\n\nخطة الفقرة\nأولاً: المقدمة، من هو الشخص وما علاقتك به\nثانياً: المظهر، العمر والطول والشعر والعينان واللباس\nثالثاً: الشخصية، صفتان أو ثلاث مع مثال لكل صفة\nرابعاً: الخاتمة، لماذا يهمّك هذا الشخص وماذا تعلّمت منه\n\nUseful language\nAge: in his/her twenties, middle-aged, in his/her early forties\nAppearance: tall, short, slim, well-built, curly hair, straight hair, dark eyes\nPersonality: generous, hard-working, patient, kind, honest, determined, sociable, modest\nHe/She is the kind of person who ...\nWhat I admire most about him/her is ...\n\nModel paragraph\nThe person I admire most is my aunt Latifa. She is a nurse in her early forties. She is quite tall and slim, with short dark hair and warm brown eyes. She usually wears simple clothes, and she always has a kind smile on her face. Latifa is extremely hard-working: she often works night shifts at the hospital, but she never complains. She is also very generous. Every weekend, she visits elderly people in our neighbourhood and helps them with their shopping. What I admire most about her is her patience. When I was preparing for my exams, she spent hours listening to me and encouraging me to keep trying. Thanks to her, I have learned that kindness and hard work can change people's lives. She is my role model, and I hope to become as caring as she is.\n\nYour task\nWrite a paragraph of 120 to 150 words describing a person you admire. Use at least three personality adjectives, one gerund and one infinitive from this unit.\n\nقبل أن تنهي، تحقّق من\nاستعمال المضارع البسيط في الوصف\nوضع الصفة قبل الاسم في الإنجليزية\nعلامات الترقيم والحروف الكبيرة في بداية الجمل"
+    }
+  }
+}

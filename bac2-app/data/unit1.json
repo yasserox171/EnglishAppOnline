@@ -1,0 +1,37 @@
+{
+  "unit": "Unit 1",
+  "title": "Youth: Potential and Challenges",
+  "note": "محتوى تجريبي مكتوب من الصفر. استبدله بمحتواك الخاص.",
+  "lessons": [
+    {
+      "id": "u1-l1",
+      "title": "Gerund or infinitive",
+      "sections": [
+        { "type": "video", "title": "شرح القواعد", "url": "https://example.com/videos/u1-grammar.mp4" },
+        { "type": "quiz", "title": "كويز القواعد", "questions": [
+          { "q": "I enjoy ___ music.", "options": ["listen", "to listen", "listening", "listened"], "answer": 2 },
+          { "q": "She decided ___ abroad.", "options": ["study", "studying", "to study", "studied"], "answer": 2 }
+        ]},
+        { "type": "text", "title": "نص القراءة", "body": "Young people today face many choices. Some want to work early, while others prefer to continue their studies. Both paths require planning and courage." },
+        { "type": "quiz", "title": "أسئلة على النص", "questions": [
+          { "q": "What do young people face today?", "options": ["Few choices", "Many choices", "No choices", "Old choices"], "answer": 1 }
+        ]},
+        { "type": "vocabulary", "title": "المصطلحات", "items": [
+          { "word": "courage", "meaning": "الشجاعة" },
+          { "word": "planning", "meaning": "التخطيط" }
+        ]},
+        { "type": "quiz", "title": "كويز المصطلحات", "questions": [
+          { "q": "Courage means:", "options": ["الخوف", "الشجاعة", "المال", "الوقت"], "answer": 1 }
+        ]},
+        { "type": "pronunciation", "title": "اختبار النطق", "prompts": ["courage", "planning"] },
+        { "type": "end_test", "title": "اختبار نهاية الدرس", "questions": [
+          { "q": "Choose the correct form: I avoid ___ late.", "options": ["be", "to be", "being", "been"], "answer": 2 }
+        ]}
+      ]
+    }
+  ],
+  "functions_and_writing": {
+    "functions": { "title": "Expressing opinions, agreeing and disagreeing", "phrases": ["In my opinion, ...", "I agree with you.", "I see your point, but ..."] },
+    "writing": { "title": "Describing a person", "guide": "Introduce the person, describe appearance and personality, then give one example." }
+  }
+}
